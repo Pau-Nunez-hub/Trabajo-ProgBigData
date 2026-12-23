@@ -1,0 +1,78 @@
+
+/* Estilos personalizados del trabajo */
+/* Identidad visual: verde dólar y blanco crema */
+
+
+/* 1. Los títulos */
+
+h2, h3 {
+  color: #245C3B;              /* verde dólar */
+}
+
+
+/* 2. Una línea debajo de los títulos principales */
+
+h2 {
+  border-bottom: 2px solid #398254;
+  padding-bottom: 8px;
+}
+
+
+/* 3. El texto y el fondo de la web */
+
+body {
+  background-color: #F5F5EF;   /* blanco crema */
+  color: #24332A;              /* texto oscuro */
+}
+
+p, ul, ol {
+  text-align: justify;
+}
+
+
+/* 4. Nuestras clases personalizadas */
+
+.subrayado-verde {
+  background-color: #DCEBDD;
+}
+
+.fuente {
+  font-size: 0.8em;
+  color: #68756C;
+}
+
+
+/* 5. Nuestras reglas adicionales */
+
+/* Enlaces */
+
+a {
+  color: #398254;
+}
+
+a:hover {
+  color: #245C3B;
+}
+
+
+/* Tablas */
+
+thead {
+  background-color: #E1EBE2;
+  color: #245C3B;
+}
+
+
+/* Imágenes */
+
+img {
+  border-radius: 6px;
+}
+
+
+/* Pie de página */
+
+.nav-footer {
+  background-color: #E8ECE6;
+}
+
